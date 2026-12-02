@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "year": 2010,
+    "rating": 8.8,
+    "category": "Sci-Fi",
+    "duration": "2h 28m",
+    "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "description": "A skilled thief enters people's dreams to steal secrets and is given an impossible mission."
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "rating": 8.7,
+    "category": "Sci-Fi",
+    "duration": "2h 49m",
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "description": "A team of explorers travels beyond this galaxy to discover a new home for humanity."
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "rating": 9.0,
+    "category": "Action",
+    "duration": "2h 32m",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "description": "Batman faces the Joker, a criminal mastermind who brings chaos to Gotham City."
+  },
+  {
+    "id": 4,
+    "title": "Titanic",
+    "year": 1997,
+    "rating": 7.9,
+    "category": "Romance",
+    "duration": "3h 14m",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "description": "A young couple from different social backgrounds falls in love aboard the Titanic."
+  },
+  {
+    "id": 5,
+    "title": "The Conjuring",
+    "year": 2013,
+    "rating": 7.5,
+    "category": "Horror",
+    "duration": "1h 52m",
+    "poster": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+    "description": "Paranormal investigators help a family experiencing terrifying supernatural events."
+  },
+  {
+    "id": 6,
+    "title": "Joker",
+    "year": 2019,
+    "rating": 8.4,
+    "category": "Drama",
+    "duration": "2h 02m",
+    "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "description": "A struggling comedian gradually descends into madness in Gotham City."
+  },
+  {
+    "id": 7,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "rating": 8.4,
+    "category": "Action",
+    "duration": "3h 01m",
+    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "description": "The Avengers assemble once more to reverse the destruction caused by Thanos."
+  },
+  {
+    "id": 8,
+    "title": "Finding Nemo",
+    "year": 2003,
+    "rating": 8.2,
+    "category": "Animation",
+    "duration": "1h 40m",
+    "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+    "description": "A clownfish crosses the ocean to find his missing son."
+  },
+  {
+    "id": 9,
+    "title": "The Notebook",
+    "year": 2004,
+    "rating": 7.8,
+    "category": "Romance",
+    "duration": "2h 03m",
+    "poster": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eVgY.jpg",
+    "description": "A young couple experiences a passionate love story that lasts through the years."
+  },
+  {
+    "id": 10,
+    "title": "Annabelle",
+    "year": 2014,
+    "rating": 5.5,
+    "category": "Horror",
+    "duration": "1h 39m",
+    "poster": "https://image.tmdb.org/t/p/w500/y8jK4q1SaoTW5p5b3D1l4r9j0n.jpg",
+    "description": "A mysterious doll brings terrifying supernatural events into a family's home."
+  },
+  {
+    "id": 11,
+    "title": "The Hangover",
+    "year": 2009,
+    "rating": 7.7,
+    "category": "Comedy",
+    "duration": "1h 40m",
+    "poster": "https://image.tmdb.org/t/p/w500/A0uS9r4mp2tqW0hn1H2p7e1F5m.jpg",
+    "description": "Three friends wake up after a wild bachelor party with no memory of the previous night."
+  },
+  {
+    "id": 12,
+    "title": "Coco",
+    "year": 2017,
+    "rating": 8.4,
+    "category": "Animation",
+    "duration": "1h 45m",
+    "poster": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+    "description": "A young boy enters the Land of the Dead to discover his family's musical history."
+  }
+]
